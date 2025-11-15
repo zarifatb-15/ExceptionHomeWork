@@ -1,0 +1,14 @@
+/Users/zarifababayeva/Desktop/Exceptions/Exceptions/Exceptions.Tasks/bin/Debug/net8.0/Exceptions.Tasks
+/Users/zarifababayeva/Desktop/Exceptions/Exceptions/Exceptions.Tasks/bin/Debug/net8.0/Exceptions.Tasks.deps.json
+/Users/zarifababayeva/Desktop/Exceptions/Exceptions/Exceptions.Tasks/bin/Debug/net8.0/Exceptions.Tasks.runtimeconfig.json
+/Users/zarifababayeva/Desktop/Exceptions/Exceptions/Exceptions.Tasks/bin/Debug/net8.0/Exceptions.Tasks.dll
+/Users/zarifababayeva/Desktop/Exceptions/Exceptions/Exceptions.Tasks/bin/Debug/net8.0/Exceptions.Tasks.pdb
+/Users/zarifababayeva/Desktop/Exceptions/Exceptions/Exceptions.Tasks/obj/Debug/net8.0/Exceptions.Tasks.GeneratedMSBuildEditorConfig.editorconfig
+/Users/zarifababayeva/Desktop/Exceptions/Exceptions/Exceptions.Tasks/obj/Debug/net8.0/Exceptions.Tasks.AssemblyInfoInputs.cache
+/Users/zarifababayeva/Desktop/Exceptions/Exceptions/Exceptions.Tasks/obj/Debug/net8.0/Exceptions.Tasks.AssemblyInfo.cs
+/Users/zarifababayeva/Desktop/Exceptions/Exceptions/Exceptions.Tasks/obj/Debug/net8.0/Exceptions.Tasks.csproj.CoreCompileInputs.cache
+/Users/zarifababayeva/Desktop/Exceptions/Exceptions/Exceptions.Tasks/obj/Debug/net8.0/Exceptions.Tasks.dll
+/Users/zarifababayeva/Desktop/Exceptions/Exceptions/Exceptions.Tasks/obj/Debug/net8.0/refint/Exceptions.Tasks.dll
+/Users/zarifababayeva/Desktop/Exceptions/Exceptions/Exceptions.Tasks/obj/Debug/net8.0/Exceptions.Tasks.pdb
+/Users/zarifababayeva/Desktop/Exceptions/Exceptions/Exceptions.Tasks/obj/Debug/net8.0/Exceptions.Tasks.genruntimeconfig.cache
+/Users/zarifababayeva/Desktop/Exceptions/Exceptions/Exceptions.Tasks/obj/Debug/net8.0/ref/Exceptions.Tasks.dll
